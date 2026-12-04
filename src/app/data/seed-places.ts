@@ -514,7 +514,7 @@ export const SEED_PLACES: Place[] = [
       },
     ],
     notes:
-      'Buy an America the Beautiful Pass (~$80) if hitting multiple federal sites. Pair with nearby Vermilion Cliffs, Horseshoe Bend, and Hoover Dam on a longer Arizona/Utah loop.',
+      'Buy an America the Beautiful Pass (~$80) if hitting multiple federal sites. For a tight 4-day loop (Phoenix → Sedona → South Rim → Page → Marble Canyon → Las Vegas), see Arizona 4-Day: Sedona–Canyon–Page. Also pairs with Vermilion Cliffs, Horseshoe Bend, and Hoover Dam on a longer Arizona/Utah loop.',
     mapQuery: 'Grand Canyon South Rim',
     lat: 36.0544,
     lng: -112.1401,
@@ -531,7 +531,8 @@ export const SEED_PLACES: Place[] = [
     badge: 'Arizona',
     description:
       'Dramatic red cliffs and remote desert scenery north of Grand Canyon — great add-on between the canyon and Utah parks.',
-    notes: 'Pairs well with Horseshoe Bend / Page and a Grand Canyon–Zion loop. America the Beautiful Pass covers many federal sites.',
+    notes:
+      'Day 4 of Arizona 4-Day: Sedona–Canyon–Page (Navajo Bridge / Lees Ferry / Marble Canyon corridor). Also pairs with Horseshoe Bend / Page and a Grand Canyon–Zion loop. America the Beautiful Pass covers many federal sites.',
     mapQuery: 'Vermilion Cliffs National Monument',
     lat: 36.8083,
     lng: -111.7417,
@@ -562,7 +563,8 @@ export const SEED_PLACES: Place[] = [
     region: 'Arizona',
     badge: 'Page, AZ',
     description: 'Short walk to the famous Colorado River horseshoe overlook near Page.',
-    notes: 'Combine with Antelope Canyon and a drive toward Vermilion Cliffs / Grand Canyon.',
+    notes:
+      'Day 2 sunset on Arizona 4-Day: Sedona–Canyon–Page. Combine with Antelope Canyon, Lake Powell / Wahweap, and a drive toward Vermilion Cliffs / Grand Canyon.',
     mapQuery: 'Horseshoe Bend Page Arizona',
     lat: 36.8791,
     lng: -111.5104,
@@ -596,10 +598,85 @@ export const SEED_PLACES: Place[] = [
     badge: 'Guided tour · Page',
     description: 'Slot canyon tour near Page — advance booking required.',
     notes:
-      'Expect about $80–$150 for a guided tour. Best light roughly 10:00–12:00. About a half-mile walk. Book ahead.',
+      'Day 3 of Arizona 4-Day: Sedona–Canyon–Page. Expect about $80–$150 for a guided tour. Best light roughly 10:00–12:00. About a half-mile walk. Book ahead.',
     mapQuery: 'Lower Antelope Canyon',
     lat: 36.9063,
     lng: -111.4122,
+    status: 'wishlist',
+    createdAt: now(),
+    updatedAt: now(),
+    isSeed: true,
+  },
+  {
+    id: 'arizona-sedona-canyon-page',
+    title: 'Arizona 4-Day: Sedona–Canyon–Page',
+    type: 'road-trip',
+    region: 'Arizona · Nevada',
+    badge: '4 days · fly PHX, out LAS',
+    stops: [
+      {
+        title: 'Day 1 — Phoenix → Sedona → Grand Canyon South Rim',
+        detail:
+          'Fly into Phoenix (~2 hr drive to Sedona). Explore red rocks, then ~2.5 hr to the South Rim for sunset. Overnight near the South Rim.',
+        lat: 34.8697,
+        lng: -111.761,
+        mapQuery: 'Sedona Arizona',
+      },
+      {
+        title: 'Day 2 morning — Grand Canyon sunrise + South Rim',
+        detail:
+          'Sunrise on the rim, walk the South Rim Trail, then ~35 min to Desert View Watchtower and east-rim overlooks.',
+        lat: 36.0584,
+        lng: -112.1078,
+        mapQuery: 'Mather Point Grand Canyon',
+      },
+      {
+        title: 'Day 2 afternoon — Drive to Page',
+        detail:
+          '~2 hr to Page. Explore The New Wave (permit/conditions), Shell Gas Station sand cave photo stop, then sunset at Horseshoe Bend.',
+        lat: 36.9147,
+        lng: -111.4558,
+        mapQuery: 'Page Arizona',
+      },
+      {
+        title: 'Day 3 — Page deep dive',
+        detail:
+          'Antelope Canyon tour (book ahead), Lake Powell, Wahweap Overlook, Glen Canyon Dam, and a hike to the Nautilus sandstone formation.',
+        lat: 36.9063,
+        lng: -111.4122,
+        mapQuery: 'Lower Antelope Canyon',
+      },
+      {
+        title: 'Day 4 — Marble Canyon → Las Vegas',
+        detail:
+          '~45 min to Navajo Bridge (walk the historic bridge), ~15 min to Lees Ferry, Vermilion Cliffs / Marble Canyon scenic drive, then ~4.5–5 hr to Las Vegas for the flight home.',
+        lat: 36.8167,
+        lng: -111.6333,
+        mapQuery: 'Navajo Bridge Marble Canyon Arizona',
+      },
+    ],
+    notes:
+      'Efficient Southwest bucket-list loop: Phoenix in, Las Vegas out. Tips: book Antelope Canyon in advance, start early for crowds, download offline maps, bring lots of water, leave buffer for scenic pull-offs. America the Beautiful Pass helps for Grand Canyon / Glen Canyon area; Antelope is a separate guided tour fee. Cross-link existing Grand Canyon, Horseshoe Bend, Antelope Canyon, Vermilion Cliffs, and Hoover Dam cards. Can connect north into Utah Mighty 5 if you add days.',
+    mapQuery: 'Grand Canyon South Rim',
+    lat: 36.0544,
+    lng: -112.1401,
+    status: 'wishlist',
+    createdAt: now(),
+    updatedAt: now(),
+    isSeed: true,
+  },
+  {
+    id: 'sedona-arizona',
+    title: 'Sedona',
+    type: 'standalone',
+    region: 'Arizona',
+    badge: 'Red rocks',
+    description: 'Towering red-rock formations, short scenic walks, and a classic Arizona base before the Grand Canyon.',
+    notes:
+      'Day 1 stop on Arizona 4-Day: Sedona–Canyon–Page (~2 hr from Phoenix, ~2.5 hr onward to the South Rim).',
+    mapQuery: 'Sedona Arizona',
+    lat: 34.8697,
+    lng: -111.761,
     status: 'wishlist',
     createdAt: now(),
     updatedAt: now(),
