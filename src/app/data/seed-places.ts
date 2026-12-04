@@ -127,10 +127,125 @@ export const SEED_PLACES: Place[] = [
         mapQuery: 'Chattanooga Pier',
       },
     ],
-    notes: 'Great long weekend, or extend into Great Smoky Mountains.',
+    notes:
+      'Great long weekend, or extend into Great Smoky Mountains. For a fuller TN waterfall road trip ending near Chattanooga (Lost Sea → Fall Creek Falls → Stone Door / Greeter Falls → Snooper’s Rock → Foster Falls), see Tennessee Waterfalls Road Trip.',
     mapQuery: 'Lookout Mountain Tennessee',
     lat: 35.0078,
     lng: -85.348,
+    status: 'wishlist',
+    createdAt: now(),
+    updatedAt: now(),
+    isSeed: true,
+  },
+  {
+    id: 'tennessee-waterfalls-road-trip',
+    title: 'Tennessee Waterfalls Road Trip',
+    type: 'road-trip',
+    region: 'Tennessee',
+    badge: 'Future · caves, falls & overlooks',
+    stops: [
+      {
+        title: '1 — The Lost Sea Adventure (Sweetwater)',
+        detail:
+          'America’s largest underground lake — guided cave tour + boat ride. Lodging: Sweetwater listings.',
+        lat: 35.533,
+        lng: -84.431,
+        mapQuery: 'The Lost Sea Adventure Sweetwater TN',
+      },
+      {
+        title: '2 — Piney Falls',
+        detail:
+          '~2 miles round trip, moderate — some steep terrain and creek crossings. Lodging: Crossville.',
+        lat: 35.87,
+        lng: -84.95,
+        mapQuery: 'Piney Falls State Natural Area Tennessee',
+      },
+      {
+        title: '3 — Ozone Falls',
+        detail:
+          'Short scramble to the base of a 110-ft waterfall (featured in Disney’s Jungle Book live-action). Lodging: Cookeville / Sparta.',
+        lat: 35.8806,
+        lng: -84.8122,
+        mapQuery: 'Ozone Falls Tennessee',
+      },
+      {
+        title: '4 — Burgess Falls',
+        detail:
+          'Main overlook trail ~1.5 miles round trip, moderate. Lodging: Cookeville / Sparta.',
+        lat: 36.0428,
+        lng: -85.5944,
+        mapQuery: 'Burgess Falls State Park',
+      },
+      {
+        title: '5 — Lost Creek Falls',
+        detail:
+          'Short hike to a waterfall that disappears into a cave. Lodging: McMinnville / Spencer.',
+        lat: 35.75,
+        lng: -85.35,
+        mapQuery: 'Lost Creek Falls Tennessee',
+      },
+      {
+        title: '6 — Fall Creek Falls State Park',
+        detail:
+          'Main overlook is minimal walking; explore other falls in the park too. Lodging: McMinnville / Spencer.',
+        lat: 35.6617,
+        lng: -85.3569,
+        mapQuery: 'Fall Creek Falls State Park',
+      },
+      {
+        title: '7–8 — Stone Door + Savage Falls',
+        detail:
+          'Stone Door < 2 miles round trip to a cliffside overlook. Savage Falls is short with a staircase descent. Lodging: McMinnville / Spencer / Tracy City / Monteagle.',
+        lat: 35.4506,
+        lng: -85.655,
+        mapQuery: 'Stone Door Trail Savage Gulf',
+      },
+      {
+        title: '9 — Greeter Falls',
+        detail:
+          '~1 mile round trip — multiple waterfalls + spiral staircase access. Lodging: McMinnville / Spencer / Tracy City / Monteagle.',
+        lat: 35.476,
+        lng: -85.592,
+        mapQuery: 'Greeter Falls Tennessee',
+      },
+      {
+        title: '10 — Rainbow Falls',
+        detail:
+          'Short but steep descent into the gorge. Lodging: Chattanooga.',
+        lat: 35.2,
+        lng: -85.45,
+        mapQuery: 'Rainbow Falls Tennessee',
+      },
+      {
+        title: '11 — Snooper’s Rock',
+        detail:
+          'One of the best overlooks near Chattanooga (Prentice Cooper). Lodging: Chattanooga.',
+        lat: 35.1389,
+        lng: -85.3911,
+        mapQuery: 'Snoopers Rock Prentice Cooper',
+      },
+      {
+        title: '12–13 — Denny Cove + Foster Falls',
+        detail:
+          'Denny Cove Falls ~2.5 miles round trip; Foster Falls ~2 miles. Lodging: Tracy City / Monteagle.',
+        lat: 35.1822,
+        lng: -85.6736,
+        mapQuery: 'Foster Falls Tennessee',
+      },
+      {
+        title: '14–15 — Rutledge Falls + Machine Falls',
+        detail:
+          'Both relatively short hikes. Rutledge Falls is partially on private property — stay on the designated path and respect posted signs. Lodging: Tullahoma / Manchester area.',
+        lat: 35.385,
+        lng: -86.201,
+        mapQuery: 'Machine Falls Short Springs Tennessee',
+      },
+    ],
+    notes:
+      'Underrated TN getaway: underground lake, waterfall hikes, and cliff overlooks — mostly short–moderate trails (~1–2.5 mi). Rough lodging corridor: Sweetwater → Crossville → Cookeville/Sparta → McMinnville/Spencer → Tracy City/Monteagle → Chattanooga. Ends near Lookout Mountain & Chattanooga (Rock City / Ruby Falls) if you want a tourist day. Cross-link Mid-Atlantic Mountains / Smokies if you keep going east into NC.',
+    mapQuery: 'Fall Creek Falls State Park Tennessee',
+    lat: 35.6617,
+    lng: -85.3569,
     status: 'wishlist',
     createdAt: now(),
     updatedAt: now(),
@@ -1364,7 +1479,7 @@ export const SEED_PLACES: Place[] = [
       },
     ],
     notes:
-      'Future Mid-Atlantic / Appalachian mountains list. Northern cluster: Shenandoah Valley + Hawksbill + Harpers Ferry (VA/WV weekend). Mid: Dolly Sods + Poconos. Southern NC/TN: Great Smokies, then Valley Bear Farms in Balsam Grove as a Pisgah / Brevard glamping base with Courthouse Falls, Paradise Falls (experienced), Bird Rock Falls (roadside), and Blue Ridge Parkway / Black Balsam. Pairs with Virginia Appalachian Road Trip (Parkway / AT) and Lookout Mountain / Chattanooga if you keep pushing south.',
+      'Future Mid-Atlantic / Appalachian mountains list. Northern cluster: Shenandoah Valley + Hawksbill + Harpers Ferry (VA/WV weekend). Mid: Dolly Sods + Poconos. Southern NC/TN: Great Smokies, then Valley Bear Farms in Balsam Grove as a Pisgah / Brevard glamping base with Courthouse Falls, Paradise Falls (experienced), Bird Rock Falls (roadside), and Blue Ridge Parkway / Black Balsam. For a dedicated TN waterfall sweep (Lost Sea → Fall Creek Falls → Stone Door → Chattanooga overlooks), see Tennessee Waterfalls Road Trip. Also pairs with Virginia Appalachian Road Trip and Lookout Mountain / Chattanooga.',
     mapQuery: 'Shenandoah National Park',
     lat: 38.293,
     lng: -78.6796,
