@@ -9,7 +9,7 @@ import {
 import { GeocodeService } from './geocode.service';
 
 const STORAGE_KEY = 'travel-planning-hub.v1';
-const STORE_VERSION = 20;
+const STORE_VERSION = 21;
 
 export interface PlaceDraft {
   title: string;
