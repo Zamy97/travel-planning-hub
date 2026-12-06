@@ -432,6 +432,8 @@ export const SEED_PLACES: Place[] = [
     region: 'Oregon',
     badge: 'Oregon',
     description: 'Mountain views, waterfalls, alpine lakes, craft breweries, and river paths.',
+    notes:
+      'Region C (Inland Oregon) on West Coast Road Trip 2027 — pair with Smith Rock, Crater Lake, Toketee Falls, and Multnomah Falls.',
     mapQuery: 'Bend Oregon',
     lat: 44.0582,
     lng: -121.3153,
@@ -447,6 +449,8 @@ export const SEED_PLACES: Place[] = [
     region: 'Oregon',
     badge: 'Oregon',
     description: 'Deep blue caldera, rim drive overlooks, and volcanic landscapes.',
+    notes:
+      'Region C (Inland Oregon) on West Coast Road Trip 2027. Natural link north to Bend / Smith Rock or west toward the Oregon coast regions.',
     mapQuery: 'Crater Lake National Park',
     lat: 42.9446,
     lng: -122.109,
@@ -523,7 +527,7 @@ export const SEED_PLACES: Place[] = [
     badge: 'California',
     description: 'Storybook cottages, Pacific bluffs, and oceanfront dining.',
     notes:
-      'Natural base for Pacific Coast Highway / Big Sur (CA-1) on Scenic Drives Across America — best Apr–Oct.',
+      'Natural base for Pacific Coast Highway / Big Sur (CA-1) on Scenic Drives Across America — best Apr–Oct. Also Region H on West Coast Road Trip 2027 with Point Reyes, Pebble Beach, Big Sur, and Hearst Castle.',
     mapQuery: 'Carmel-by-the-Sea CA',
     lat: 36.5552,
     lng: -121.9233,
@@ -887,7 +891,7 @@ export const SEED_PLACES: Place[] = [
       },
     ],
     notes:
-      'Arrive before ~7:00 AM for valley parking. Bike rental about $40/day. Half Dome summit needs a lottery win. America the Beautiful Pass recommended with Sequoia / Kings Canyon. Yosemite Valley Loop (Southside & Northside Drives) is on Scenic Drives Across America — best Apr–Oct.',
+      'Arrive before ~7:00 AM for valley parking. Bike rental about $40/day. Half Dome summit needs a lottery win. America the Beautiful Pass recommended with Sequoia / Kings Canyon. Yosemite Valley Loop (Southside & Northside Drives) is on Scenic Drives Across America — best Apr–Oct. Region A on West Coast Road Trip 2027 with Mono Lake, Mammoth, June Lake, and Tahoe.',
     mapQuery: 'Yosemite Valley',
     lat: 37.7459,
     lng: -119.5936,
@@ -1319,10 +1323,95 @@ export const SEED_PLACES: Place[] = [
       },
     ],
     notes:
-      'Bucket list of 10 scenic drives — not one continuous road trip. Pick regionally: CA coast (PCH + Yosemite), Oregon (101 + Columbia River), Southwest (Zion–Mt Carmel, Byway 12, Oak Creek, Monument Valley), East (Blue Ridge Parkway, Smugglers’ Notch). Cross-links existing Zion, Yosemite, Sedona, Monument Valley, Virginia Appalachian, and Carmel cards.',
+      'Bucket list of 10 scenic drives — not one continuous road trip. Pick regionally: CA coast (PCH + Yosemite), Oregon (101 + Columbia River), Southwest (Zion–Mt Carmel, Byway 12, Oak Creek, Monument Valley), East (Blue Ridge Parkway, Smugglers’ Notch). Cross-links existing Zion, Yosemite, Sedona, Monument Valley, Virginia Appalachian, and Carmel cards. For a fuller CA/OR/WA place list by region, see West Coast Road Trip 2027.',
     mapQuery: 'Blue Ridge Parkway',
     lat: 36.4442,
     lng: -81.1287,
+    status: 'wishlist',
+    createdAt: now(),
+    updatedAt: now(),
+    isSeed: true,
+  },
+  {
+    id: 'west-coast-road-trip-2027',
+    title: 'West Coast Road Trip 2027',
+    type: 'road-trip',
+    region: 'California · Oregon · Washington',
+    badge: 'Future · 9 regions · 40+ places',
+    stops: [
+      {
+        title: 'A — Central California & Sierra Nevada',
+        detail:
+          'Sequoia, Kings Canyon, Mono Lake, Bishop, Mammoth Lakes, June Lake Loop, Yosemite, Lake Tahoe. Pair with existing Sequoia / Kings Canyon / Yosemite cards.',
+        lat: 37.8651,
+        lng: -119.5383,
+        mapQuery: 'Yosemite National Park',
+      },
+      {
+        title: 'B — Northern California',
+        detail: 'Lassen Volcanic National Park, McArthur-Burney Falls, Castle Crags, Lake Siskiyou, Mount Shasta.',
+        lat: 40.4977,
+        lng: -121.4207,
+        mapQuery: 'Lassen Volcanic National Park',
+      },
+      {
+        title: 'C — Inland Oregon',
+        detail:
+          'Crater Lake, Toketee Falls, Bend, Smith Rock State Park, Multnomah Falls. Pair with existing Crater Lake + Bend cards; Multnomah sits on the Columbia River Highway scenic drive.',
+        lat: 42.8684,
+        lng: -122.1685,
+        mapQuery: 'Crater Lake National Park',
+      },
+      {
+        title: 'D — Washington Coast',
+        detail: 'Olympic National Park, Cape Flattery, Rialto Beach, Hole-in-the-Wall, Ruby Beach.',
+        lat: 47.8021,
+        lng: -123.6044,
+        mapQuery: 'Olympic National Park',
+      },
+      {
+        title: 'E — Northern / Central Oregon Coast',
+        detail:
+          'Cannon Beach, Ecola State Park, Neahkahnie Viewpoint, Cape Meares Lighthouse, Yaquina Head Lighthouse, Thor’s Well. Overlaps Oregon Coast Highway (US-101).',
+        lat: 45.8918,
+        lng: -123.9615,
+        mapQuery: 'Cannon Beach Oregon',
+      },
+      {
+        title: 'F — Southern Oregon Coast',
+        detail: 'Bandon Beach, Face Rock, Cape Blanco, Port Orford, Harris Beach.',
+        lat: 43.119,
+        lng: -124.408,
+        mapQuery: 'Bandon Beach Oregon',
+      },
+      {
+        title: 'G — Northern California Coast',
+        detail: 'Redwood National and State Parks, Trees of Mystery, Klamath River Overlook, Mendocino, Lost Coast.',
+        lat: 41.2132,
+        lng: -124.0046,
+        mapQuery: 'Redwood National Park',
+      },
+      {
+        title: 'H — Bay Area & Central California Coast',
+        detail:
+          'Point Reyes, Carmel-by-the-Sea, Pebble Beach, Big Sur, Hearst Castle. Pair with Carmel card + Pacific Coast Highway scenic drive.',
+        lat: 36.2704,
+        lng: -121.8073,
+        mapQuery: 'Big Sur California',
+      },
+      {
+        title: 'I — Southern California Coast',
+        detail: 'Channel Islands National Park, La Jolla Cove, Balboa Island, Newport Beach, Laguna Beach.',
+        lat: 34.0069,
+        lng: -119.7785,
+        mapQuery: 'Channel Islands National Park',
+      },
+    ],
+    notes:
+      'Not one continuous itinerary — nine West Coast regions you can do alone or stitch together for a long CA/OR/WA summer road trip (target 2027). America the Beautiful Pass covers most national parks. Cross-links: Yosemite, Sequoia, Kings Canyon, Crater Lake, Bend, Carmel, Scenic Drives (PCH, Oregon 101, Columbia River / Multnomah). Pick 1–3 regions per trip so driving stays sane.',
+    mapQuery: 'Pacific Coast Highway California',
+    lat: 36.2704,
+    lng: -121.8073,
     status: 'wishlist',
     createdAt: now(),
     updatedAt: now(),
