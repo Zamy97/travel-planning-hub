@@ -1572,10 +1572,100 @@ export const SEED_PLACES: Place[] = [
       },
     ],
     notes:
-      'Future Southern Coast wishlist. Can be one long FL→Carolinas sweep or split into Florida parks vs historic coast towns (St. Augustine / Savannah / Charleston / Outer Banks). Pairs with existing Tybee Island if you want more Georgia coast.',
+      'Future Southern Coast wishlist. Can be one long FL→Carolinas sweep or split into Florida parks vs historic coast towns (St. Augustine / Savannah / Charleston / Outer Banks). For Tampa Bay / Sarasota / SW Florida beaches and museums, see Florida Gulf Coast Highlights. Pairs with existing Tybee Island if you want more Georgia coast.',
     mapQuery: 'Charleston South Carolina',
     lat: 32.7765,
     lng: -79.9311,
+    status: 'wishlist',
+    createdAt: now(),
+    updatedAt: now(),
+    isSeed: true,
+  },
+  {
+    id: 'florida-gulf-coast-highlights',
+    title: 'Florida Gulf Coast Highlights',
+    type: 'road-trip',
+    region: 'Florida',
+    badge: 'Future · Tampa Bay / Sarasota / SW FL',
+    stops: [
+      {
+        title: 'Bean Point Beach — Anna Maria Island',
+        detail:
+          'Secluded white sand and turquoise water — great for sunsets and dolphin sightings. North end of Anna Maria Island. Open sunrise–10:00 PM.',
+        lat: 27.533,
+        lng: -82.743,
+        mapQuery: 'Bean Point Beach Anna Maria Island',
+      },
+      {
+        title: 'Oscar Scherer State Park — Osprey',
+        detail:
+          'Hike, bike, or kayak with wildlife and scenic trails. 1843 S Tamiami Trail, Osprey. 8:00 AM–sunset daily.',
+        lat: 27.17,
+        lng: -82.482,
+        mapQuery: 'Oscar Scherer State Park',
+      },
+      {
+        title: 'The Ringling Museum — Sarasota',
+        detail:
+          'Art, history, and gardens on a historic estate. 5401 Bay Shore Rd. 10:00 AM–5:00 PM daily; Thursdays until 8:00 PM.',
+        lat: 27.3826,
+        lng: -82.5603,
+        mapQuery: 'The Ringling Museum Sarasota',
+      },
+      {
+        title: 'The Canyons Zip Line & Adventure Park — Ocala',
+        detail:
+          'Zip lines over canyons and lakes — a Florida surprise. 8045 NW Gainesville Rd, Ocala. Tours often ~9:00 AM–4:00 PM; book ahead.',
+        lat: 29.252,
+        lng: -82.198,
+        mapQuery: 'The Canyons Zip Line Ocala',
+      },
+      {
+        title: 'The Dalí Museum — St. Petersburg',
+        detail:
+          'Major surrealism collection. 1 Dali Blvd. 10:00 AM–6:00 PM daily; Thursdays until 8:00 PM.',
+        lat: 27.7659,
+        lng: -82.6317,
+        mapQuery: 'Dalí Museum St Petersburg',
+      },
+      {
+        title: 'Fort De Soto Park — Tierra Verde',
+        detail:
+          'Pristine beaches, historic fort, and outdoor activities. 3500 Pinellas Bayway S. 7:00 AM–11:00 PM daily.',
+        lat: 27.6153,
+        lng: -82.7357,
+        mapQuery: 'Fort De Soto Park',
+      },
+      {
+        title: 'Four Mile Cove Ecological Preserve — Cape Coral',
+        detail:
+          'Peaceful mangrove boardwalks and wildlife viewing. 2220 SE 21st Ave. 8:00 AM–dusk daily.',
+        lat: 26.567,
+        lng: -81.95,
+        mapQuery: 'Four Mile Cove Ecological Preserve',
+      },
+      {
+        title: 'Sunshine Skyway Bridge — Tampa Bay',
+        detail:
+          'Iconic bridge with big Tampa Bay views (I-275). Open 24/7 — use overlook parks for photos, not the travel lanes.',
+        lat: 27.623,
+        lng: -82.659,
+        mapQuery: 'Sunshine Skyway Bridge',
+      },
+      {
+        title: 'Boca Grande — Gasparilla Island',
+        detail:
+          'Charming island town with beaches and historic sites. Local shops keep varying hours.',
+        lat: 26.7529,
+        lng: -82.2623,
+        mapQuery: 'Boca Grande Florida',
+      },
+    ],
+    notes:
+      'Southwest / Gulf Coast Florida cluster — beaches, museums, parks, and one zip-line day in Ocala. Best season tip from the share: spring for pleasant weather and blooms. Natural split: Anna Maria / Sarasota / St. Pete / Fort De Soto / Skyway as one Tampa Bay loop; Cape Coral + Boca Grande as a SW Florida stretch; Ocala as a separate inland day if driving north. Cross-link Southern Coast (Everglades / Keys / St. Augustine) for a fuller Florida sweep.',
+    mapQuery: 'Sarasota Florida',
+    lat: 27.3364,
+    lng: -82.5307,
     status: 'wishlist',
     createdAt: now(),
     updatedAt: now(),
