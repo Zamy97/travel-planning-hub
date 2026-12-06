@@ -542,15 +542,23 @@ export const SEED_PLACES: Place[] = [
     title: 'Royal Gorge Train — Cañon City, CO',
     type: 'road-trip',
     region: 'Colorado',
-    badge: 'Future · April-friendly',
+    badge: 'Future · Scenic + Santa Express',
     stops: [
       {
         title: 'Royal Gorge Route Railroad',
         detail:
-          'Scenic train through the Royal Gorge along the Arkansas River — often called a top travel experience. Shared tip: April can already look spectacular (book seasonal train packages ahead).',
+          'Scenic train through the Royal Gorge along the Arkansas River — often called a top travel experience. Shared tip: April can already look spectacular (book seasonal train packages ahead). Cozy cars + open-air cars for the views.',
         lat: 38.4466,
         lng: -105.2411,
         mapQuery: 'Royal Gorge Route Railroad Canon City Colorado',
+      },
+      {
+        title: 'Santa Express (Polar Express vibes)',
+        detail:
+          'Holiday season run — magical Colorado holiday train through the gorge to the North Pole with Santa onboard (cocoa, cookies, gifts for kids). Don’t miss Santa whether you’re inside or out on the open cars. Book early; Nov–Dec dates sell out. Official: Santa Express / Holiday Train at royalgorgeroute.com.',
+        lat: 38.4466,
+        lng: -105.2411,
+        mapQuery: 'Royal Gorge Route Railroad Santa Express Canon City',
       },
       {
         title: 'Royal Gorge Bridge & Park',
@@ -562,14 +570,14 @@ export const SEED_PLACES: Place[] = [
       },
       {
         title: 'Cañon City',
-        detail: 'Small Colorado base for the train depot, food, and overnight if you’re not day-tripping from Colorado Springs / Pueblo.',
+        detail: 'Small Colorado base for the Santa Fe Depot (401 Water St), food, and overnight if you’re not day-tripping from Colorado Springs / Pueblo.',
         lat: 38.442,
         lng: -105.242,
         mapQuery: 'Canon City Colorado',
       },
     ],
     notes:
-      'Half-day to overnight Colorado getaway focused on the Royal Gorge train. April can already deliver big scenery. Pair later with a longer Colorado Rockies trip (Pikes Peak / Garden of the Gods corridor is ~1 hr north via Colorado Springs).',
+      'Two seasons, one gorge: spring/summer scenic ride (April already looks great) OR winter Santa Express — the Polar Express in real life. Holiday train ~1–1.5 hrs with Santa visit; book ahead. Pair later with a longer Colorado Rockies trip (Pikes Peak / Garden of the Gods corridor is ~1 hr north via Colorado Springs).',
     mapQuery: 'Royal Gorge Route Railroad Canon City',
     lat: 38.4466,
     lng: -105.2411,
