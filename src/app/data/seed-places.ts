@@ -537,6 +537,48 @@ export const SEED_PLACES: Place[] = [
     isSeed: true,
   },
 
+  {
+    id: 'royal-gorge-train-co',
+    title: 'Royal Gorge Train — Cañon City, CO',
+    type: 'road-trip',
+    region: 'Colorado',
+    badge: 'Future · April-friendly',
+    stops: [
+      {
+        title: 'Royal Gorge Route Railroad',
+        detail:
+          'Scenic train through the Royal Gorge along the Arkansas River — often called a top travel experience. Shared tip: April can already look spectacular (book seasonal train packages ahead).',
+        lat: 38.4466,
+        lng: -105.2411,
+        mapQuery: 'Royal Gorge Route Railroad Canon City Colorado',
+      },
+      {
+        title: 'Royal Gorge Bridge & Park',
+        detail:
+          'Easy same-day add-on above the gorge — bridge walk and park overlooks of the canyon the train runs through.',
+        lat: 38.4614,
+        lng: -105.3253,
+        mapQuery: 'Royal Gorge Bridge and Park',
+      },
+      {
+        title: 'Cañon City',
+        detail: 'Small Colorado base for the train depot, food, and overnight if you’re not day-tripping from Colorado Springs / Pueblo.',
+        lat: 38.442,
+        lng: -105.242,
+        mapQuery: 'Canon City Colorado',
+      },
+    ],
+    notes:
+      'Half-day to overnight Colorado getaway focused on the Royal Gorge train. April can already deliver big scenery. Pair later with a longer Colorado Rockies trip (Pikes Peak / Garden of the Gods corridor is ~1 hr north via Colorado Springs).',
+    mapQuery: 'Royal Gorge Route Railroad Canon City',
+    lat: 38.4466,
+    lng: -105.2411,
+    status: 'wishlist',
+    createdAt: now(),
+    updatedAt: now(),
+    isSeed: true,
+  },
+
   // --- Southwest & Sierra plans ---
   {
     id: 'grand-canyon',
