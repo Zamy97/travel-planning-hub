@@ -527,7 +527,7 @@ export const SEED_PLACES: Place[] = [
     badge: 'California',
     description: 'Storybook cottages, Pacific bluffs, and oceanfront dining.',
     notes:
-      'Natural base for Pacific Coast Highway / Big Sur (CA-1) on Scenic Drives Across America — best Apr–Oct. Also Region H on West Coast Road Trip 2027 with Point Reyes, Pebble Beach, Big Sur, and Hearst Castle.',
+      'Natural base for Pacific Coast Highway / Big Sur (CA-1) on Scenic Drives Across America — best Apr–Oct. Also Region H on West Coast Road Trip 2027 with Point Reyes, Pebble Beach, Big Sur, and Hearst Castle. One of the five towns on USA Nature Bucket-List Towns.',
     mapQuery: 'Carmel-by-the-Sea CA',
     lat: 36.5552,
     lng: -121.9233,
@@ -581,6 +581,103 @@ export const SEED_PLACES: Place[] = [
     mapQuery: 'Royal Gorge Route Railroad Canon City',
     lat: 38.4466,
     lng: -105.2411,
+    status: 'wishlist',
+    createdAt: now(),
+    updatedAt: now(),
+    isSeed: true,
+  },
+
+  {
+    id: 'usa-nature-bucketlist-towns',
+    title: 'USA Nature Bucket-List Towns',
+    type: 'road-trip',
+    region: 'Alaska · Utah · California · Wyoming · Arizona',
+    badge: 'Future · 5 nature towns',
+    stops: [
+      {
+        title: 'Juneau, Alaska',
+        detail:
+          'Capital city wrapped in mountains and water — glaciers, rainforest hikes, cozy cafés, and harbor evenings. Fly or ferry in (no road from the Lower 48).',
+        lat: 58.3019,
+        lng: -134.4197,
+        mapQuery: 'Juneau Alaska',
+      },
+      {
+        title: 'Moab, Utah',
+        detail:
+          'Red-rock base for Arches, Canyonlands, Potash Road, and Dead Horse Point — café mornings, canyon drives, sunset dinners.',
+        lat: 38.5733,
+        lng: -109.5498,
+        mapQuery: 'Moab Utah',
+      },
+      {
+        title: 'Carmel-by-the-Sea, California',
+        detail:
+          'Storybook cottages, Pacific bluffs, and oceanfront dining — perfect with PCH / Big Sur drives.',
+        lat: 36.5552,
+        lng: -121.9233,
+        mapQuery: 'Carmel-by-the-Sea CA',
+      },
+      {
+        title: 'Jackson, Wyoming',
+        detail:
+          'Mountain-town gateway to Grand Teton and Yellowstone — Town Square vibes, big-sky drives, dinner after a day on the trails.',
+        lat: 43.4799,
+        lng: -110.7624,
+        mapQuery: 'Jackson Wyoming',
+      },
+      {
+        title: 'Sedona, Arizona',
+        detail:
+          'Red-rock awe with short scenic walks, Oak Creek Canyon drives, and a classic café-to-dinner town rhythm.',
+        lat: 34.8697,
+        lng: -111.761,
+        mapQuery: 'Sedona Arizona',
+      },
+    ],
+    notes:
+      'Not one continuous itinerary — five USA towns that prove “city” can mean nature first: café → breathtaking drive → lovely dinner. Pick one or stitch regionally. Cross-links: Juneau + Jackson cards; Moab / Carmel / Sedona standalones; Utah Mighty 5, Glacier–Yellowstone–Tetons, Arizona 4-Day, West Coast 2027, Scenic Drives.',
+    mapQuery: 'Moab Utah',
+    lat: 38.5733,
+    lng: -109.5498,
+    status: 'wishlist',
+    createdAt: now(),
+    updatedAt: now(),
+    isSeed: true,
+  },
+
+  {
+    id: 'juneau-alaska',
+    title: 'Juneau',
+    type: 'standalone',
+    region: 'Alaska',
+    badge: 'Nature town · Alaska',
+    description:
+      'Mountain-and-water capital — glaciers, rainforest trails, harbor cafés, and long summer light.',
+    notes:
+      'On USA Nature Bucket-List Towns. Fly or Alaska Marine Highway ferry only — no contiguous road link. Classic hits: Mendenhall Glacier, Tracy Arm / Endicott Arm day cruises, downtown + Mount Roberts tram. Summer is prime; shoulder seasons are quieter.',
+    mapQuery: 'Juneau Alaska',
+    lat: 58.3019,
+    lng: -134.4197,
+    status: 'wishlist',
+    createdAt: now(),
+    updatedAt: now(),
+    isSeed: true,
+  },
+
+  {
+    id: 'jackson-wyoming',
+    title: 'Jackson',
+    type: 'standalone',
+    region: 'Wyoming',
+    badge: 'Nature town · Tetons',
+    description:
+      'Cowboy-meets-alpine base for Grand Teton and Yellowstone — Town Square arches, big mountain views, and trail-day dinners.',
+    notes:
+      'On USA Nature Bucket-List Towns. Natural base for Days 8–10 of Glacier, Yellowstone & Grand Teton. Summer hiking / wildlife; winter for Jackson Hole ski energy. Book lodging early in peak seasons.',
+    mapQuery: 'Jackson Wyoming',
+    lat: 43.4799,
+    lng: -110.7624,
     status: 'wishlist',
     createdAt: now(),
     updatedAt: now(),
@@ -805,7 +902,7 @@ export const SEED_PLACES: Place[] = [
     badge: 'Red rocks',
     description: 'Towering red-rock formations, short scenic walks, and a classic Arizona base before the Grand Canyon.',
     notes:
-      'Day 1 stop on Arizona 4-Day: Sedona–Canyon–Page (~2 hr from Phoenix, ~2.5 hr onward to the South Rim). Oak Creek Canyon Drive (AZ-89A) is on Scenic Drives Across America — best Apr–May, Sep–Oct.',
+      'Day 1 stop on Arizona 4-Day: Sedona–Canyon–Page (~2 hr from Phoenix, ~2.5 hr onward to the South Rim). Oak Creek Canyon Drive (AZ-89A) is on Scenic Drives Across America — best Apr–May, Sep–Oct. One of the five towns on USA Nature Bucket-List Towns.',
     mapQuery: 'Sedona Arizona',
     lat: 34.8697,
     lng: -111.761,
@@ -1182,7 +1279,7 @@ export const SEED_PLACES: Place[] = [
     description:
       'Perfect base for Utah’s red rock country — towering arches, endless canyons, and cliff overlooks that feel like another planet.',
     notes:
-      'Day-trip hub for Arches National Park, Canyonlands National Park, Dead Horse Point State Park, Potash Road along the Colorado River, and Capitol Reef a bit farther west. Fits Days 5–7 of the Las Vegas → Utah Mighty 5 loop. Summer/fall for rafting & mountain biking; winter for quieter parks.',
+      'Day-trip hub for Arches National Park, Canyonlands National Park, Dead Horse Point State Park, Potash Road along the Colorado River, and Capitol Reef a bit farther west. Fits Days 5–7 of the Las Vegas → Utah Mighty 5 loop. Summer/fall for rafting & mountain biking; winter for quieter parks. One of the five towns on USA Nature Bucket-List Towns.',
     mapQuery: 'Moab Utah',
     lat: 38.5733,
     lng: -109.5498,
